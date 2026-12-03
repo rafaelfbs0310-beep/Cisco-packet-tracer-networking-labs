@@ -1,0 +1,12 @@
+# Packet Tracer autosave / backup
+*.pkt~
+*.pka~
+*.pkz~
+*.bak
+~*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
